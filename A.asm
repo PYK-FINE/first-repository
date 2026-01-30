@@ -23,6 +23,7 @@ NAME NA
 ;       2003 / 10 / 06 VER 1.00
 ;       2003 / 12 / 26 VER HANGUL
 ;       2006 / 12 / 13 VER 110_2
+;	2026 / 01 / 29 VER TEST_MODE
 ;
 ;
 ;
@@ -6660,6 +6661,7 @@ DSP_RATIO_UNDER_TABLE1:   ; SCREEN NUMBER
         DB      03,8
         DB      04
         DB      0FFH    ; END CODE
+        DB      0FFH    ; END CODE
 ;
 DSP_RATIO_UNDER_TABLE2:
         DB      01                              ; CHRACTOR FORM CODE
@@ -6697,6 +6699,7 @@ DSP_RATIO_METAL_TABLE1:   ; SCREEN NUMBER
 ;
 DSP_RATIO_METAL_TABLE2:
         DB      01                              ; CHRACTOR FORM CODE
+        DW      (HSIZE_1*110)+34      ; DISPLAY POSITION
         DW      (HSIZE_1*110)+34      ; DISPLAY POSITION
 ;
 ;
